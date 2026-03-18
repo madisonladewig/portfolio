@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+
+/* our custom CSS file*/ 
+.directoryNav {
+    display: block;
+    font-size: 1.5em;
+    font-weight: bold;
+    @apply text-center mb-3 pb-1 border-b-1
+}
+
+.directoryResults {
+    @apply flex flex-row shrink-0 flex-wrap justify-between
+}
+
+.directoryEntry {
+    @apply w-80 inline-block mb-2
+}
+
+.directoryEntry > div {
+    @apply  border-2 rounded-lg pl-1.5 pr-1.5 pt-1 pb-1
+}
+
+.directoryEntry header {
+    @apply border-b-2 mb-2 flex flex-row justify-between
+}
+
+.directoryEntry header .performer {
+    @apply flex flex-row flex-wrap justify-start gap-x-1.5
+}
+
+.directoryEntry header a {
+    @apply no-underline font-bold
+}
+
+.directoryEntry li {
+    @apply list-none italic
+}
+
+.bioImage {
+    @apply float-right pl-1.5
+}

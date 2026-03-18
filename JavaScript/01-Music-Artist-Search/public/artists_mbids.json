@@ -1,0 +1,342 @@
+[
+    {
+        "artist": "A Tribe Called Quest",
+        "mbid": "9689aa5a-4471-4fb4-9721-07cecda0fa9f"
+    },
+    {
+        "artist": "Alice Cooper",
+        "mbid": "4d7928cd-7ed2-4282-8c29-c0c9f966f1bd"
+    },
+    {
+        "artist": "Alphaville",
+        "mbid": "31aa6f87-8d00-4ae9-a5cc-6d7eeea109d2"
+    },
+    {
+        "artist": "Amy Grant",
+        "mbid": "3cd18a93-1797-4bbb-9b8a-c096d5e7864c"
+    },
+    {
+        "artist": "Aphex Twin",
+        "mbid": "f22942a1-6f70-4f48-866e-238cb2308fbd"
+    },
+    {
+        "artist": "Arcade Fire",
+        "mbid": "52074ba6-e495-4ef3-9bb4-0703888a9f68"
+    },
+    {
+        "artist": "Arvo P\u00e4rt",
+        "mbid": "ae0b2424-d4c5-4c54-82ac-fe3be5453270"
+    },
+    {
+        "artist": "Bj\u00f6rk",
+        "mbid": "87c5dedd-371d-4a53-9f7f-80522fb7f3cb"
+    },
+    {
+        "artist": "Black Sabbath",
+        "mbid": "5182c1d9-c7d2-4dad-afa0-ccfeada921a8"
+    },
+    {
+        "artist": "Bob Dylan",
+        "mbid": "72c536dc-7137-4477-a521-567eeb840fa8"
+    },
+    {
+        "artist": "Brian Eno",
+        "mbid": "ff95eb47-41c4-4f7f-a104-cdc30f02e872"
+    },
+    {
+        "artist": "Can",
+        "mbid": "c8b03190-306c-4120-bb0b-6f2ebfc06ea5"
+    },
+    {
+        "artist": "Carl Franklin",
+        "mbid": "c9a33cce-bd36-4e41-b208-e655bfc0fb45"
+    },
+    {
+        "artist": "Cocteau Twins",
+        "mbid": "000fc734-b7e1-4a01-92d1-f544261b43f5"
+    },
+    {
+        "artist": "Dan Gibson",
+        "mbid": "8b91414e-6f3f-416e-8f2b-138c74b92635"
+    },
+    {
+        "artist": "David Bowie",
+        "mbid": "5441c29d-3602-4898-b1a1-b77fa23b8e50"
+    },
+    {
+        "artist": "Death Grips",
+        "mbid": "f9133036-ab3d-4e97-bd11-7a2c98ad148a"
+    },
+    {
+        "artist": "DJ Shadow",
+        "mbid": "efa2c11a-1a35-4b60-bc1b-66d37de88511"
+    },
+    {
+        "artist": "Don Francisco",
+        "mbid": "5a2e43fd-dcc7-48b3-97a4-393ad8250a70"
+    },
+    {
+        "artist": "Elliott Smith",
+        "mbid": "03ad1736-b7c9-412a-b442-82536d63a5c4"
+    },
+    {
+        "artist": "Enya",
+        "mbid": "4967c0a1-b9f3-465e-8440-4598fd9fc33c"
+    },
+    {
+        "artist": "Fishmans",
+        "mbid": "7cb10b27-d6a5-439b-961d-8edc6389f2ba"
+    },
+    {
+        "artist": "Frank Ocean",
+        "mbid": "e520459c-dff4-491d-a6e4-c97be35e0044"
+    },
+    {
+        "artist": "Genius/GZA",
+        "mbid": "550cb78b-4995-4873-baea-76ef265531f5"
+    },
+    {
+        "artist": "George Winston",
+        "mbid": "a6b93c3c-88bc-431c-a46c-155dee9371aa"
+    },
+    {
+        "artist": "Glen Campbell",
+        "mbid": "57976431-1a5c-4968-a422-b92c5e9b0d4f"
+    },
+    {
+        "artist": "Godspeed You! Black Emperor",
+        "mbid": "3648db01-b29d-4ab9-835c-83f6a5068fe4"
+    },
+    {
+        "artist": "J Dilla",
+        "mbid": "cbcbb22c-3a8d-46af-b4ba-09c98f0d7931"
+    },
+    {
+        "artist": "John Coltrane",
+        "mbid": "b625448e-bf4a-41c3-a421-72ad46cdb831"
+    },
+    {
+        "artist": "Joy Division",
+        "mbid": "9a58fda3-f4ed-4080-a3a5-f457aac9fcdd"
+    },
+    {
+        "artist": "Kanye West",
+        "mbid": "164f0d73-1234-4e2c-8743-d77bf2191051"
+    },
+    {
+        "artist": "Kate Bush",
+        "mbid": "4b585938-f271-45e2-b19a-91c634b5e396"
+    },
+    {
+        "artist": "Keith Green",
+        "mbid": "f40eb81d-62a6-4e88-b742-e2933ffe68b3"
+    },
+    {
+        "artist": "Kendrick Lamar",
+        "mbid": "381086ea-f511-4aba-bdf9-71c753dc5077"
+    },
+    {
+        "artist": "King Crimson",
+        "mbid": "b38225b8-8e5f-42aa-bcdc-7bae5b5bdab3"
+    },
+    {
+        "artist": "Led Zeppelin",
+        "mbid": "678d88b2-87b0-403b-b63d-5da7465aecc3"
+    },
+    {
+        "artist": "Leonard Cohen",
+        "mbid": "65314b12-0e08-43fa-ba33-baaa7b874c15"
+    },
+    {
+        "artist": "Liquid Mind",
+        "mbid": "b14ce368-d382-406a-9c55-feeed3bdcd3c"
+    },
+    {
+        "artist": "Loretta Lynn",
+        "mbid": "613260c3-d620-4645-94cd-33cd55f29b1e"
+    },
+    {
+        "artist": "Madvillain",
+        "mbid": "4e024037-14b7-4aea-99ad-c6ace63b9620"
+    },
+    {
+        "artist": "Marvin Gaye",
+        "mbid": "afdb7919-059d-43c1-b668-ba1d265e7e42"
+    },
+    {
+        "artist": "Metallica",
+        "mbid": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab"
+    },
+    {
+        "artist": "Michael Card",
+        "mbid": "d1de79d5-3ca3-42f5-8d82-fbc71a76ec93"
+    },
+    {
+        "artist": "Miles Davis",
+        "mbid": "561d854a-6a28-4aa7-8c99-323e6ce46c2a"
+    },
+    {
+        "artist": "Charles Mingus",
+        "mbid": "f3b8e107-abe8-4743-b6a3-4a4ee995e71f"
+    },
+    {
+        "artist": "My Bloody Valentine",
+        "mbid": "8ca01f46-53ac-4af2-8516-55a909c0905e"
+    },
+    {
+        "artist": "Nas",
+        "mbid": "4de8f8d0-8b7c-4f50-bb80-c94fcdf1053b"
+    },
+    {
+        "artist": "Nature Sound Series",
+        "mbid": "d80a0cec-6052-4ee2-be65-6946cf293e79"
+    },
+    {
+        "artist": "Nature Sounds",
+        "mbid": "20328bb6-97fc-45be-b665-b2929bae91cf"
+    },
+    {
+        "artist": "Neil Young",
+        "mbid": "75167b8b-44e4-407b-9d35-effe87b223cf"
+    },
+    {
+        "artist": "Neutral Milk Hotel",
+        "mbid": "a506f761-2c22-4b2f-8a94-bd748c2c8f75"
+    },
+    {
+        "artist": "Nick Drake",
+        "mbid": "99ea432a-e3d8-42cb-9d5e-db316a6a8458"
+    },
+    {
+        "artist": "OutKast",
+        "mbid": "73fdb566-a9b1-494c-9f32-51768ec9fd27"
+    },
+    {
+        "artist": "Petra",
+        "mbid": "a2da9a16-4f14-4fe6-84e0-ff882fc1664f"
+    },
+    {
+        "artist": "Pink Floyd",
+        "mbid": "83d91898-7763-47d7-b03b-b92132375c47"
+    },
+    {
+        "artist": "Pixies",
+        "mbid": "b6b2bb8d-54a9-491f-9607-7b546023b433"
+    },
+    {
+        "artist": "Portishead",
+        "mbid": "8f6bd1e4-fbe1-4f50-aa9b-94c450ec0f11"
+    },
+    {
+        "artist": "Prince",
+        "mbid": "070d193a-845c-479f-980e-bef15710653e"
+    },
+    {
+        "artist": "Radiohead",
+        "mbid": "a74b1b7f-71a5-4011-9441-d0b5e4122711"
+    },
+    {
+        "artist": "Rod Stewart",
+        "mbid": "a35237a0-4f47-40a6-b6f3-1e786db23402"
+    },
+    {
+        "artist": "Sigur R\u00f3s",
+        "mbid": "f6f2326f-6b25-4170-b89d-e235b25508e8"
+    },
+    {
+        "artist": "Slint",
+        "mbid": "b3f9f1c0-8b1a-4c7f-9c3e-3f2b6f9b3e3e"
+    },
+    {
+        "artist": "Slowdive",
+        "mbid": "a16371b9-7d36-497a-a9d4-42b0a0440c5e"
+    },
+    {
+        "artist": "Sonic Youth",
+        "mbid": "5cbef01b-cc35-4f52-af7b-d0df0c4f61b9"
+    },
+    {
+        "artist": "Steven Curtis Chapman",
+        "mbid": "810ae1de-02f8-4fca-9909-cb9119022749"
+    },
+    {
+        "artist": "Stevie Wonder",
+        "mbid": "1ee18fb3-18a6-4c7f-8ba0-bc41cdd0462e"
+    },
+    {
+        "artist": "Sufjan Stevens",
+        "mbid": "01d3c51b-9b98-418a-8d8e-37f6fab59d8c"
+    },
+    {
+        "artist": "Swans",
+        "mbid": "3285dc48-9505-469d-ad8a-bdf2d3dba632"
+    },
+    {
+        "artist": "Talk Talk",
+        "mbid": "a74f43e4-50c4-4b19-a2ce-c05ce9bccb03"
+    },
+    {
+        "artist": "Talking Heads",
+        "mbid": "a94a7155-c79d-4409-9fcf-220cb0e4dc3a"
+    },
+    {
+        "artist": "Television",
+        "mbid": "f5b7c2e0-5c6e-4f1e-9b7e-8c3d2f6b7c4e"
+    },
+    {
+        "artist": "The Beach Boys",
+        "mbid": "ebfc1398-8d96-47e3-82c3-f782abcdb13d"
+    },
+    {
+        "artist": "The Beatles",
+        "mbid": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d"
+    },
+    {
+        "artist": "The Clash",
+        "mbid": "8f92558c-2baa-4758-8c38-615519e9deda"
+    },
+    {
+        "artist": "The Cure",
+        "mbid": "69ee3720-a7cb-4402-b48d-a02c366f2bcf"
+    },
+    {
+        "artist": "The Doors",
+        "mbid": "9efff43b-3b29-4082-824e-bc82f646f93d"
+    },
+    {
+        "artist": "The Jimi Hendrix Experience",
+        "mbid": "33b3c323-77c2-417c-a5b4-af7e6a111cc9"
+    },
+    {
+        "artist": "The Microphones",
+        "mbid": null
+    },
+    {
+        "artist": "The Smiths",
+        "mbid": "40f5d9e4-2de7-4f2d-ad41-e31a9a9fea27"
+    },
+    {
+        "artist": "The Stooges",
+        "mbid": "794c6bf2-3241-416f-9b8f-24e2d84a1c4b"
+    },
+    {
+        "artist": "The Velvet Underground",
+        "mbid": "94b0fb9d-a066-4823-b2ec-af1d324bcfcf"
+    },
+    {
+        "artist": "Tom Waits",
+        "mbid": "c3aeb863-7b26-4388-94e8-5a240f2be21b"
+    },
+    {
+        "artist": "Various Artists",
+        "mbid": "89ad4ac3-39f7-470e-963a-56509c546377"
+    },
+    {
+        "artist": "Wu-Tang Clan",
+        "mbid": "0febdcf7-4e1f-4661-9493-b40427de2c13"
+    },
+    {
+        "artist": "Yes",
+        "mbid": "c1d4f2ba-cf39-460c-9528-6b827d3417a1"
+    }
+]
